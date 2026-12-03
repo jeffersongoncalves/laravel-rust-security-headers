@@ -2,6 +2,10 @@
 
 # Laravel Rust Security Headers
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-security-headers?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-security-headers/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-security-headers/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-security-headers?style=flat-square)](LICENSE.md)
+
 Baseline security headers for [Laravel for Rust](https://laravel.com/rust): a strict **Content Security Policy** with a per-request **nonce**, **HSTS** over HTTPS, and the usual hardening headers.
 
 Rust port of [jeffersongoncalves/laravel-security-headers](https://github.com/jeffersongoncalves/laravel-security-headers).
