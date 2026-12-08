@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-security-headers](https://github.com/je
 
 ```toml
 [dependencies]
-jg-laravel-rust-security-headers = "0.2"
+jeffersongoncalves-laravel-rust-security-headers = "0.2"
 ```
 
 Register the provider in `src/app.rs`. It appends the `SecurityHeaders` middleware to the `web` group:
