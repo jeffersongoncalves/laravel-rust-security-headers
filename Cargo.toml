@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-security-headers"
+name = "jg-laravel-rust-security-headers"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,6 +8,9 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-security-headers"
 keywords = ["laravel", "security", "csp", "hsts", "headers"]
 categories = ["web-programming::http-server"]
+
+[lib]
+name = "laravel_rust_security_headers"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
