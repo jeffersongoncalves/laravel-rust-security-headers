@@ -8,13 +8,12 @@ use laravel_rust_security_headers::{
 
 fn app(configure: impl Fn(&mut SecurityHeadersConfig) + Send + Sync + 'static) -> Application {
     // The web group encrypts cookies, so it needs a key.
-    let mut env = Env::default();
-    env.set(vec![(
-        "APP_KEY".into(),
-        "base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=".into(),
-    )]);
     Application::configure()
-        .replace_env(env)
+        .replace_env(Env::default())
+        .with_env(
+            "APP_KEY",
+            "base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        )
         .with_providers(|providers| {
             providers.add(SecurityHeadersServiceProvider);
         })
